@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spieltisch: Fantasy-Abende mit Regiepult und Tischansicht</title>
+<meta name="description" content="Ein kostenloser 3D-Spieltisch für Rollenspielrunden. Eine Datei, kein Konto, keine Installation.">
+<meta name="theme-color" content="#0C2022">
+<link rel="stylesheet" href="seite.css"><script src="seite.js" defer></script></head><body>
+<a class="sprung" href="#laden">Direkt zum Herunterladen</a>
+<main>
+<section class="strecke" aria-label="Rundgang durch den Spieltisch">
+  <div class="stand">
+    <div class="ersatz" aria-hidden="true"><img src="bilder/akt-1.jpg" alt=""><img src="bilder/akt-2.jpg" alt=""><img src="bilder/akt-3.jpg" alt=""><img src="bilder/akt-4.jpg" alt=""><img src="bilder/akt-5.jpg" alt=""><img src="bilder/akt-6.jpg" alt=""></div>
+    <canvas class="buehne" role="img" aria-label="Ein Fachwerkdorf in 3D, das sich beim Scrollen verändert"></canvas>
+    <div class="schleier"></div>
+    <div class="vorhang" aria-hidden="true"><i></i><i></i></div>
+    <article class="akt titel" data-von="0" data-bis=".10"><h1>Spieltisch</h1><p>Eure Fantasy-Runde bekommt eine Bühne. Du führst Regie, alle anderen schauen auf den großen Bildschirm.</p><p class="tasten"><a class="knopf" href="Spieltisch.html" download="Spieltisch.html">Spieltisch herunterladen</a><a class="knopf still" href="Spieltisch.html">Im Browser starten</a></p><p class="wink">Scrolle, und der Abend beginnt.</p></article>
+    <article class="akt" data-von=".13" data-bis=".33"><h2>Die Gruppe kommt an</h2><p>Vier Figuren, ein Dorfplatz, ein leerer Fahnenmast. Du ziehst die Figuren mit der Maus, und der Tisch sieht jede Bewegung.</p></article>
+    <article class="akt" data-von=".36" data-bis=".52"><h2>Es wird Abend</h2><p>Morgen, Mittag, Dämmerung oder Nacht wählst du mit einem Klick. Fenster leuchten, Schatten wandern, die Musik wechselt mit.</p></article>
+    <article class="akt" data-von=".55" data-bis=".68"><h2>Mitten im Dorf</h2><p>Zeig den Schauplatz aus den Augen einer Figur. Dann stehen alle am Tisch auf der Straße und schauen zum Gasthaus hinauf.</p></article>
+    <article class="akt" data-von=".71" data-bis=".83"><h2>Das Wetter kippt</h2><p>Regen, Nebel, Schnee oder Gewitter. Blitz und Donner kommen vom Spieltisch, die Gänsehaut vom Vorlesen.</p></article>
+    <article class="akt kampf" data-von=".86" data-bis="1.1"><h2>Orks am Brunnen</h2><p>Der Spieltisch würfelt Initiative, Angriff und Parade. Eure eigenen Würfel zählen natürlich auch.</p>
+      <div class="zauber" role="group" aria-label="Zauber ausprobieren"><button data-zauber="feuerball" aria-pressed="true">Feuerball</button><button data-zauber="blitz" aria-pressed="false">Blitz</button><button data-zauber="eis" aria-pressed="false">Eissplitter</button><button data-zauber="runen" aria-pressed="false">Runenkreis</button></div><p class="wink nur3d">Wähle einen Zauber und klicke auf den Platz.</p></article>
+  </div>
+</section>
+
+<section class="zwei">
+  <div class="text"><h2>Du siehst alles. Der Tisch sieht, was du zeigst.</h2><p>Der Spieltisch öffnet zwei Fenster. Auf deinem liegen Geheimnisse, Proben und verborgene Gegner. Das andere kommt auf den Fernseher und zeigt nur, was die Gruppe schon entdeckt hat.</p></div>
+  <div class="vergleich"><img src="bilder/sicht-tisch.jpg" width="1600" height="883" loading="lazy" alt="Tischansicht: Unerforschtes liegt im Dunkeln"><img class="oben" src="bilder/sicht-regie.jpg" width="1600" height="883" loading="lazy" alt="Dieselbe Szene am Regiepult: Die verborgenen Gegner sind sichtbar"><b class="links">Dein Regiepult</b><b class="rechts">Der Tisch</b><i class="kante" aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Zwischen Regiepult und Tisch vergleichen"></div>
+</section>
+
+<section class="welt">
+  <div class="text"><h2>Würfle dir eine Welt</h2><p>Küsten, Gebirge, Länder, Leute und eine große Geschichte entstehen jedes Mal neu. Auch wer Regie führt, erfährt erst beim Spielen, was dahintersteckt. Probier es gleich hier aus.</p>
+    <div class="wahl"><label for="form">Form der Welt</label><select id="form"><option value="">Überrasch mich</option><option value="kontinent">Ein Kontinent</option><option value="zwei">Zwei Kontinente</option><option value="inseln">Eine Inselwelt</option></select><button class="knopf" id="wuerfeln">Welt würfeln</button></div>
+    <p class="welt-wort" role="status">Das Bild zeigt die Rabenlande, eine Welt von vielen.</p></div>
+  <div class="weltfeld"><img src="bilder/welt.jpg" width="1600" height="900" loading="lazy" alt="Gewürfelte Inselwelt mit sieben Ländern"></div>
+</section>
+
+<section class="helden">
+  <div class="text"><h2>Bau dir einen Helden</h2><p>Volk, Beruf, Talente, Zauber, Schwächen und ein Hut, wenn es sein muss. Der Spieltisch rechnet mit und stellt die Figur gleich ins Dorf. Wer mitspielt, baut zu Hause und schickt dir die Datei.</p></div>
+  <img src="bilder/schmiede.jpg" width="1600" height="900" loading="lazy" alt="Heldenschmiede: links die Figur in 3D, rechts ihre Talente">
+  <div class="text"><h2>Geh ruhig hinein</h2><p>Gasthäuser, Wohnhäuser, Schmieden, Scheunen, Tempel und Burgen haben ein Innenleben. Ein Klick auf die Tür, und die Gruppe steht in der Stube. Welche Zimmer der Tisch sieht, entscheidest du.</p></div>
+  <img src="bilder/gasthaus.jpg" width="1600" height="900" loading="lazy" alt="Ein Gasthaus von innen, mit Schankraum, Küche und Gästezimmern">
+</section>
+
+<section class="beispiele">
+  <div class="text"><h2>Was in den Glockenlanden so geredet wird</h2><p>Die mitgelieferte Welt hat zwölf Länder, 147 Orte und 148 fertige Abenteuer. Hier sind sechs Gerüchte aus den Wirtshäusern. Mehr verraten wir nicht, vielleicht spielst du ja mit.</p></div>
+  <ul class="reihe" tabindex="0" aria-label="Beispiele für Abenteuer">
+    <li class="weit"><img src="bilder/ort-1.jpg" loading="lazy" width="1600" height="900" alt="Fest auf dem Dorfplatz"><blockquote>In Rabenfurt stiehlt jemand Dinge und legt dafür Quittungen hin. Der Rat ist außer sich, denn die Quittungen stimmen.</blockquote><h3>Der ehrliche Dieb von Rabenfurt</h3></li>
+    <li><img src="bilder/ort-2.jpg" loading="lazy" width="1600" height="900" alt="Dunkles Gewölbe im Fackelschein"><blockquote>In Eisenruh gibt es eine Tür, die von unten verriegelt ist. Seit drei Nächten klopft es höflich.</blockquote><h3>Es klopft von unten</h3></li>
+    <li class="weit"><img src="bilder/ort-3.jpg" loading="lazy" width="1600" height="900" alt="Wilde Landschaft"><blockquote>Auf Sankt Walburg haben die Schafe den Bürgermeister abgewählt. Es war eine saubere Wahl.</blockquote><h3>Der Rat der Schafe</h3></li>
+    <li><img src="bilder/ort-4.jpg" loading="lazy" width="1600" height="900" alt="Tropfsteinhöhle"><blockquote>In den Kupferhalden fahren die Loren von selbst. Lore Sieben kommt seit gestern mit Briefen zurück.</blockquote><h3>Lore Sieben fährt allein</h3></li>
+    <li class="weit"><img src="bilder/ort-5.jpg" loading="lazy" width="1600" height="900" alt="Burg im Unwetter"><blockquote>Der Finsterfürst Norbert sucht Helden, die ihn besiegen. Er bietet Verpflegung und ein Gästezimmer.</blockquote><h3>Der Finsterfürst gibt sich Mühe</h3></li>
+    <li><img src="bilder/ort-6.jpg" loading="lazy" width="1600" height="900" alt="Regiepult mit Weltkarte"><blockquote>Ein Fischer aus Rumfass ist angeklagt, das Meer beleidigt zu haben. Darauf steht der Untergang des ganzen Dorfes.</blockquote><h3>Der eine Paragraf</h3></li>
+  </ul>
+</section>
+
+<section class="drin"><div class="text"><h2>Alles in einer Datei</h2></div>
+  <dl>
+    <div><dt>Karten und Schauplätze</dt><dd>Dörfer, Häfen, Burgen, Wälder, Verliese und Höhlen in 3D. Mit dem Weltenbauer baust du eigene.</dd></div>
+    <div><dt>Abenteuer</dt><dd>Fertige, gewürfelte und selbst geschriebene. Mit Vorlesetexten, Geheimnissen, Proben und Karten.</dd></div>
+    <div><dt>Würfel und Kampf</dt><dd>Proben, Initiative, Manöver, Wunden und Rettung in letzter Sekunde. Jeden Wurf im Kampf und bei Talentproben kannst du durch echte Würfel ersetzen.</dd></div>
+    <div><dt>Helden und Zauber</dt><dd>21 Berufe, dazu Zauber und Wunder mit Kosten, Widerstand und Wirkung. Heldenbögen lassen sich ausdrucken.</dd></div>
+    <div><dt>Musik und Geräusche</dt><dd>Sie passen sich Ort, Wetter und Stimmung an und entstehen direkt im Browser.</dd></div>
+    <div><dt>Deine Daten</dt><dd>Spielstände bleiben auf deinem Rechner. Es gibt kein Konto und keine Werbung.</dd></div>
+  </dl></section>
+
+<section class="laden" id="laden">
+  <div class="text"><h2>In einer Minute am Tisch</h2><p>Du brauchst einen Computer mit einem aktuellen Chrome und am besten einen zweiten Bildschirm. Für Handys ist das Regiepult zu groß.</p></div>
+  <ol>
+    <li><h3>Herunterladen</h3><p>Eine einzige Datei, etwa 2,1 MB groß.</p><p><a class="knopf dunkel" href="Spieltisch.html" download="Spieltisch.html">Spieltisch herunterladen</a></p></li>
+    <li><h3>Doppelklicken</h3><p>Die Datei öffnet sich im Browser. Falls ein anderes Programm startet, klicke sie mit rechts an und wähle „Öffnen mit“ und dann Chrome. Internet brauchst du ab jetzt keines mehr.</p></li>
+    <li><h3>Zweites Fenster aufziehen</h3><p>Wähle ein Abenteuer, klicke auf „Tischfenster öffnen“ und zieh das neue Fenster auf den Fernseher. Dann öffnest du den Vorhang.</p></li>
+  </ol>
+  <p class="nur-online">Nur mal hineinschauen? <a href="Spieltisch.html">Starte den Spieltisch direkt hier im Browser.</a></p>
+  <p class="warnung"><strong>Spielst du bei jemandem mit?</strong> Dann stöbere lieber nicht in den Glockenlanden. In der Datei stehen alle Geheimnisse.</p>
+</section>
+</main>
+<footer><p>Der Spieltisch ist ein privates, kostenloses Fanprojekt für Runden, die mit den Regeln von „Das Schwarze Auge“ spielen. Er ist nicht offiziell und steht in keiner Verbindung zu den Rechteinhabern. Das Regelwerk ersetzt er nicht. Welten, Texte und Karten sind frei erfunden.</p><p>Verwendet three.js (MIT) und die Schriften Alegreya Sans und Grenze Gotisch (OFL).</p></footer>
+</body></html>
