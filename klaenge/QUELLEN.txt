@@ -8,34 +8,65 @@ amboss: hammer-on-anvil | themightyglider | CC0 | https://opengameart.org/conten
 anstossen: 100-cc0-sfx | rubberduck | CC0 | https://opengameart.org/content/100-cc0-sfx
 anstossen: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
 applaus: applause-in-a-large-hall-or-church | eXpl0it3r | CC0 | https://opengameart.org/content/applause-in-a-large-hall-or-church
+beben: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+beben: DragonsMouth | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+beizglocke: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
+blitz: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+blitz: Storm thunderbolts.ogg | stephan | Public domain | https://commons.wikimedia.org/wiki/File:Storm_thunderbolts.ogg
+blitz: Thunder | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 blubbern: FountainPaintPot | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 blubbern: YELLArtistPaintPots141124 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 bruellen: YELLGrizzlyBearVocalizations20160520Android1 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+brutzeln: boiling-water-loops | TinyWorlds | CC0 | https://opengameart.org/content/boiling-water-loops
+brutzeln: fireplace-sound-loop | PagDev | CC0 | https://opengameart.org/content/fireplace-sound-loop
 daneben: 20-sword-sound-effects-attacks-and-clashes | StarNinjas | CC0 | https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
 dielen: 100-cc0-metal-and-wood-sfx | rubberduck | CC0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx
 dielen: 50-rpg-sound-effects | Kenney | CC0 | https://opengameart.org/content/50-rpg-sound-effects
 donner: Storm thunderbolts.ogg | stephan | Public domain | https://commons.wikimedia.org/wiki/File:Storm_thunderbolts.ogg
 donner: Thunderstorm after hot summer day 17 minutes 02 of 04.ogg | stephan | Public domain | https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_02_of_04.ogg
 donner: Thunder | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+eis: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+eis: YellowstoneLakeSings | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+eis: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 eisriss: YellowstoneLakeSings | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 esel: 157763 felix-blume a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav | felix-blume | CC0 | https://commons.wikimedia.org/wiki/File:157763_felix-blume_a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav
 eule: Tawny owl calling at night in Tuntorp, Brastad, Sweden.ogg | W.carter | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Tawny_owl_calling_at_night_in_Tuntorp,_Brastad,_Sweden.ogg
 falke: Falco rusticolus.ogg | Bubulcus | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Falco_rusticolus.ogg
+fanfare: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
+feder: pencil-sounds | AntumDeluge | CC0 | https://opengameart.org/content/pencil-sounds
+feuerball: 100-cc0-sfx | rubberduck | CC0 | https://opengameart.org/content/100-cc0-sfx
+feuerball: catching-fire | themightyglider | CC0 | https://opengameart.org/content/catching-fire
+feuerball: YELLMapleFire20160814T04ms3 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+fiedel: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 fledermaus: bat-screeches | AntumDeluge | CC0 | https://opengameart.org/content/bat-screeches
+floete: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 fluegel: large-wings-flap | AntumDeluge | CC0 | https://opengameart.org/content/large-wings-flap
+fluestern: dialog-vocal-samples | MirceaKitsune | CC0 | https://opengameart.org/content/dialog-vocal-samples
 frosch: GreenTreeFrogEvergladesNP | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 frosch: PigFrogEvergladesNP | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+funkeln: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
+gelungen: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 geysir: OldFaithful11162014 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+glanz: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 glas: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
-glocke: Striking a bell 15cm large.ogg | stephan | Public domain | https://commons.wikimedia.org/wiki/File:Striking_a_bell_15cm_large.ogg
+glocke: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 grollen: DragonsMouth | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+gurren: Dove cooing.ogg | mary905 | Public domain | https://commons.wikimedia.org/wiki/File:Dove_cooing.ogg
 hahn: Medium rooster crowing.ogg | alys | Public domain | https://commons.wikimedia.org/wiki/File:Medium_rooster_crowing.ogg
 hahn: Small rooster crowing.ogg | alys | Public domain | https://commons.wikimedia.org/wiki/File:Small_rooster_crowing.ogg
+harfe: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
+haustritt: 50-rpg-sound-effects | Kenney | CC0 | https://opengameart.org/content/50-rpg-sound-effects
+haustritt: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+haustritt: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
+heilung: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
+herz: heartbeat-sounds | bart | CC0 | https://opengameart.org/content/heartbeat-sounds
 hirsch: ElkBugle1 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+horn: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 huhn: Hens leaving coop.ogg | alys | Public domain | https://commons.wikimedia.org/wiki/File:Hens_leaving_coop.ogg
 huhn: ChickensMIMA | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 hund: dog-barking-mono | HaelDB | CC0 | https://opengameart.org/content/dog-barking-mono
 hund: dog-sounds | pauliuw | CC0 | https://opengameart.org/content/dog-sounds
+jubel: Clapping hurray.ogg | starlite | Public domain | https://commons.wikimedia.org/wiki/File:Clapping_hurray.ogg
 kamel: camel-groan | AntumDeluge | CC0 | https://opengameart.org/content/camel-groan
 katze: 2015-11-24.νιαούρισμα.Νιάου.noise reduced.flac | Tsester | CC0 | https://commons.wikimedia.org/wiki/File:2015-11-24.%CE%BD%CE%B9%CE%B1%CE%BF%CF%8D%CF%81%CE%B9%CF%83%CE%BC%CE%B1.%CE%9D%CE%B9%CE%AC%CE%BF%CF%85.noise_reduced.flac
 katze: Meow of a Siamese cat - freemaster2.wav | freemaster2 | CC0 | https://commons.wikimedia.org/wiki/File:Meow_of_a_Siamese_cat_-_freemaster2.wav
@@ -44,13 +75,16 @@ katze: cat-purr-meow | Kerzoven | CC0 | https://opengameart.org/content/cat-purr
 ketten: 80-cc0-rpg-sfx | rubberduck | CC0 | https://opengameart.org/content/80-cc0-rpg-sfx
 klopfen: 100-cc0-metal-and-wood-sfx | rubberduck | CC0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx
 knarren: 50-rpg-sound-effects | Kenney | CC0 | https://opengameart.org/content/50-rpg-sound-effects
+korn: 040201LowerGeyserBasinWindInTreesBinaural01011 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 kraehe: CommonRavenGRTE | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 kraehe: RavenBlackSandBasin | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 l-blaetter: 040201LowerGeyserBasinWindInTreesBinaural01011 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 l-dorf: crowd-shoutingspeaking-ambience | StarNinjas | CC0 | https://opengameart.org/content/crowd-shoutingspeaking-ambience
 l-feuer: fireplace-sound-loop | PagDev | CC0 | https://opengameart.org/content/fireplace-sound-loop
+l-fluestern: dialog-vocal-samples | MirceaKitsune | CC0 | https://opengameart.org/content/dialog-vocal-samples
 l-fluss: austral | yorgen (AustralWaves) | CC0 | https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings
 l-froesche: ChorusFrogs | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+l-gewoelbe: loopable-dungeon-ambience | JaggedStone | CC0 | https://opengameart.org/content/loopable-dungeon-ambience
 l-hof: Hens leaving coop.ogg | alys | Public domain | https://commons.wikimedia.org/wiki/File:Hens_leaving_coop.ogg
 l-hof: Corner of a sheep field in summer.ogg | earthcalling | Public domain | https://commons.wikimedia.org/wiki/File:Corner_of_a_sheep_field_in_summer.ogg
 l-hof: ChickensMIMA | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
@@ -63,39 +97,71 @@ l-regen: austral | yorgen (AustralWaves) | CC0 | https://opengameart.org/content
 l-schenke: crowd-shoutingspeaking-ambience | StarNinjas | CC0 | https://opengameart.org/content/crowd-shoutingspeaking-ambience
 l-urwald: austral | yorgen (AustralWaves) | CC0 | https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings
 l-voegel: YELLDawnChorus | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+l-werkstatt: 50-rpg-sound-effects | Kenney | CC0 | https://opengameart.org/content/50-rpg-sound-effects
+l-werkstatt: blacksmiths-hammer | VishwaJai | CC0 | https://opengameart.org/content/blacksmiths-hammer
+l-werkstatt: fireplace-sound-loop | PagDev | CC0 | https://opengameart.org/content/fireplace-sound-loop
+l-werkstatt: hammer-on-anvil | themightyglider | CC0 | https://opengameart.org/content/hammer-on-anvil
+l-werkstatt: saw-or-wood-impact | StarNinjas | CC0 | https://opengameart.org/content/saw-or-wood-impact
 l-wind: wind1 | Luke.RUSTLTD | CC0 | https://opengameart.org/content/wind1
+ladenglocke: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 lanzenstoss: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
 maus: mouse-imitation | AntumDeluge | CC0 | https://opengameart.org/content/mouse-imitation
+misslungen: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 moewe: Gull 1.ogg | avphillips | Public domain | https://commons.wikimedia.org/wiki/File:Gull_1.ogg
 moewe: Gull 2.ogg | avphillips | Public domain | https://commons.wikimedia.org/wiki/File:Gull_2.ogg
 moewe: WesternGull | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 muenzen: Coins dropped on wooden floor.ogg | ezwa | Public domain | https://commons.wikimedia.org/wiki/File:Coins_dropped_on_wooden_floor.ogg
 muenzen: Coin dropped on wooden floor.ogg | ezwa | Public domain | https://commons.wikimedia.org/wiki/File:Coin_dropped_on_wooden_floor.ogg
+nagen: 80-cc0-creature-sfx | rubberduck | CC0 | https://opengameart.org/content/80-cc0-creature-sfx
+niesen: genuine-sneeze-sound | qubodup | CC0 | https://opengameart.org/content/genuine-sneeze-sound
+orgel: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
+papagei: Perruche.ogg | Bubulcus | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Perruche.ogg
 parade: 20-sword-sound-effects-attacks-and-clashes | StarNinjas | CC0 | https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+patzer: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
+pfeil: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+pfeil: battle-sound-effects | Ogrebane | CC0 | https://opengameart.org/content/battle-sound-effects
 pferd: horse-trotting | EZduzziteh | CC0 | https://opengameart.org/content/horse-trotting
 planschen: 40-cc0-water-splash-slime-sfx | rubberduck | CC0 | https://opengameart.org/content/40-cc0-water-splash-slime-sfx
 platsch: 40-cc0-water-splash-slime-sfx | rubberduck | CC0 | https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+rauch: OldFaithful11162014 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+rudern: 100-cc0-metal-and-wood-sfx | rubberduck | CC0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+rudern: 40-cc0-water-splash-slime-sfx | rubberduck | CC0 | https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+runen: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
+saege: Snoring of old man.ogg | Saaabaaato | CC0 | https://commons.wikimedia.org/wiki/File:Snoring_of_old_man.ogg
+saegen: saw-or-wood-impact | StarNinjas | CC0 | https://opengameart.org/content/saw-or-wood-impact
+sandrieseln: fantozzis-footsteps-grasssand-stone | Fantozzi | CC0 | https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
 schaf: Sheep bleating.ogg | earthcalling | Public domain | https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg
 schaf: Corner of a sheep field in summer.ogg | earthcalling | Public domain | https://commons.wikimedia.org/wiki/File:Corner_of_a_sheep_field_in_summer.ogg
+schiffsglocke: Striking a bell 15cm large.ogg | stephan | Public domain | https://commons.wikimedia.org/wiki/File:Striking_a_bell_15cm_large.ogg
 schloss: 100-cc0-metal-and-wood-sfx | rubberduck | CC0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx
 schloss: 100-cc0-sfx-2 | rubberduck | CC0 | https://opengameart.org/content/100-cc0-sfx-2
 schloss: door-lock-sounds | Cough-E | CC0 | https://opengameart.org/content/door-lock-sounds
 schneiden: 50-rpg-sound-effects | Kenney | CC0 | https://opengameart.org/content/50-rpg-sound-effects
+schrei: YellowstoneLakeSings | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+schrei: wind1 | Luke.RUSTLTD | CC0 | https://opengameart.org/content/wind1
 schritte: 100-cc0-sfx-2 | rubberduck | CC0 | https://opengameart.org/content/100-cc0-sfx-2
 schritte: austral | yorgen (AustralWaves) | CC0 | https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings
 schwert: 20-sword-sound-effects-attacks-and-clashes | StarNinjas | CC0 | https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
 segel: large-wings-flap | AntumDeluge | CC0 | https://opengameart.org/content/large-wings-flap
 seite: 50-rpg-sound-effects | Kenney | CC0 | https://opengameart.org/content/50-rpg-sound-effects
+specht: Woodpecker tapping.ogg | U.S. Fish and Wildlife Service | Public domain | https://commons.wikimedia.org/wiki/File:Woodpecker_tapping.ogg
+spieluhr: Lullaby wound up clock guten abend gute nacht.ogg | stephan | Public domain | https://commons.wikimedia.org/wiki/File:Lullaby_wound_up_clock_guten_abend_gute_nacht.ogg
+spinnrad: 50-rpg-sound-effects | Kenney | CC0 | https://opengameart.org/content/50-rpg-sound-effects
+spinnrad: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 steindeckel: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
 steindeckel: stone-door | bonebrah | CC0 | https://opengameart.org/content/stone-door
 summen: Bee buzzing sound (animal noises).opus | Free Sounds Library User Spanac | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Bee_buzzing_sound_(animal_noises).opus
 summen: BeeYOSE | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+tauwerk: tree-creaking | AntumDeluge | CC0 | https://opengameart.org/content/tree-creaking
 treffer: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+trommeln: VSCO 2 Community Edition, echte Einzeltöne von Orchesterinstrumenten | Versilian Studios | CC0 | https://github.com/sgossner/VSCO-2-CE
 tropfen: 100-cc0-sfx | rubberduck | CC0 | https://opengameart.org/content/100-cc0-sfx
 tuer: 100-cc0-sfx | rubberduck | CC0 | https://opengameart.org/content/100-cc0-sfx
 tuer: creaky-door-hinge-spooky | w.forster.1 | CC0 | https://opengameart.org/content/creaky-door-hinge-spooky
 tuer: door-lock-sounds | Cough-E | CC0 | https://opengameart.org/content/door-lock-sounds
+uhr: ticking-clock | bart | CC0 | https://opengameart.org/content/ticking-clock
 uhu: SpottedOwlYOSE | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+vorhang: 50-rpg-sound-effects | Kenney | CC0 | https://opengameart.org/content/50-rpg-sound-effects
 wiehern: Mares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s002.oga | Lemasson A, Remeuf K, Trabalon M, Cuir F, Hausberger M | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Mares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s002.oga
 wiehern: Mares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s003.oga | Lemasson A, Remeuf K, Trabalon M, Cuir F, Hausberger M | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Mares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s003.oga
 wiehern: Mares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s004.oga | Lemasson A, Remeuf K, Trabalon M, Cuir F, Hausberger M | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Mares-Prefer-the-Voices-of-Highly-Fertile-Stallions-pone.0118468.s004.oga
@@ -103,7 +169,7 @@ wolf: WolfDENA | National Park Service | gemeinfrei (Werk der US-Regierung) | ht
 wolf: YELLWolves20160111T20ms2 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 wolf: YELLWolvesDec252013 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 wucht: 75-cc0-breaking-falling-hit-sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
-wuerfel: 100-cc0-metal-and-wood-sfx | rubberduck | CC0 | https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+wuerfel: wooden-dice-on-wodden-table-roll | Wuzzy | CC0 | https://opengameart.org/content/wooden-dice-on-wodden-table-roll
 ziege: Herd of goats bleating.ogg | stephan | Public domain | https://commons.wikimedia.org/wiki/File:Herd_of_goats_bleating.ogg
 
-Musik (Dateien m-…): Into the Wilds, Song of the Forge, World of Magic, Legionnaire | Scott Buckley, www.scottbuckley.com.au | CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ | https://www.scottbuckley.com.au/library/ | in der Lautstärke angeglichen und in Abschnitte geteilt
+Musik (Dateien m-…): A Dragon’s Lullaby, Balefire, Born of the Sky, Call to Adventure, Childhood, First Snow, Golden Hour, Honour among Thieves, Ignis, Incantation, Into the Wilds, Legionnaire, Memories of Stone, Midvinter, Path Through the Mountains, Pathfinder, Reverie, Ride the Wind, Shadows and Dust, Song of the Forge, Three Sheets to the Wind, Uprising, Wanderlust, Wildflowers, Winter Waltz, World of Magic, The Great Sea, The Old Ones | Scott Buckley, www.scottbuckley.com.au | CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ | https://www.scottbuckley.com.au/library/ | in der Lautstärke angeglichen und in Abschnitte geteilt
