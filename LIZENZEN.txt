@@ -151,3 +151,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+Menschenfiguren (Kleidung, Körper, Haare, Bewegungen): Quaternius, https://quaternius.com, CC0 1.0
+Oberflächen, Laub und einige Modelle: Poly Haven, https://polyhaven.com, CC0 1.0. Urheber je Datei stehen im Spiel unter „Mitwirkende und Quellen“.
+Milchstraße und Mond: NASA/Goddard Space Flight Center Scientific Visualization Studio, Ernie Wright. Daten: ESA/Gaia, LRO, Arizona State University
