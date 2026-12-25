@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Weltenwürfel: Fantasy-Abende mit Regiepult und Tischansicht</title>
-<meta name="description" content="Weltenwürfel ist ein kostenloser 3D-Spieltisch für Rollenspielrunden. Eine Datei, kein Konto, keine Installation.">
+<meta name="description" content="Weltenwürfel ist ein kostenloser 3D-Spieltisch für Rollenspielrunden. Im Browser öffnen und losspielen, ohne Konto und ohne Installation.">
 <meta name="theme-color" content="#0C2022">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="symbol-192.png"><link rel="apple-touch-icon" href="symbol-180.png">
-<link rel="stylesheet" href="seite.css"><script src="seite.js" defer></script></head><body>
-<a class="sprung" href="#laden">Direkt zum Herunterladen</a>
+<link rel="stylesheet" href="seite.css"><script>TIERSTAND='955fde4f'</script><script src="seite.js" defer></script></head><body>
+<a class="sprung" href="#los">Direkt zum Spiel</a>
 <main>
 <section class="strecke" aria-label="Rundgang durch den Weltenwürfel">
   <div class="stand">
@@ -13,72 +13,85 @@
     <canvas class="buehne" role="img" aria-label="Ein Fachwerkdorf in 3D, das sich beim Scrollen verändert"></canvas>
     <div class="schleier"></div>
     <div class="vorhang" aria-hidden="true"><i></i><i></i></div>
-    <article class="akt titel" data-von="0" data-bis=".10"><h1>Weltenwürfel</h1><p>Eure Fantasy-Runde bekommt eine Bühne. Du führst Regie, alle anderen schauen auf den großen Bildschirm.</p><p class="tasten"><a class="knopf nurhandy" href="Spieltisch.html">Allein spielen, gleich hier</a><a class="knopf nichthandy" href="Spieltisch.html" download="Weltenwürfel.html">Weltenwürfel herunterladen</a><a class="knopf still nichthandy" href="Spieltisch.html">Im Browser starten</a></p><p class="wink">Scrolle, und der Abend beginnt.</p></article>
+    <article class="akt titel" data-von="0" data-bis=".10"><h1>Weltenwürfel</h1><p>Eure Fantasy-Runde bekommt eine Bühne. Du führst Regie am Laptop. Die anderen schauen auf den großen Bildschirm oder spielen online mit.</p><p class="tasten"><a class="knopf" href="Spieltisch.html">Jetzt im Browser spielen</a><a class="knopf still" href="Spieltisch.html#runde=">Bei Freunden mitspielen</a></p><p class="wink">Scrolle, und der Abend beginnt.</p></article>
     <article class="akt" data-von=".13" data-bis=".33"><h2>Die Gruppe kommt an</h2><p>Vier Figuren, ein Dorfplatz, ein leerer Fahnenmast. Du ziehst die Figuren mit der Maus, und der Tisch sieht jede Bewegung.</p></article>
     <article class="akt" data-von=".36" data-bis=".52"><h2>Es wird Abend</h2><p>Morgen, Mittag, Dämmerung oder Nacht wählst du mit einem Klick. Fenster leuchten, Schatten wandern, die Musik wechselt mit.</p></article>
-    <article class="akt" data-von=".55" data-bis=".68"><h2>Mitten im Dorf</h2><p>Zeig den Schauplatz aus den Augen einer Figur. Dann stehen alle am Tisch auf der Straße und schauen zum Gasthaus hinauf.</p></article>
+    <article class="akt" data-von=".55" data-bis=".68"><h2>Mitten im Dorf</h2><p>Zeig den Schauplatz aus den Augen eines Helden. Dann stehen alle am Tisch auf der Straße und schauen zum Gasthaus hinauf.</p></article>
     <article class="akt" data-von=".71" data-bis=".83"><h2>Das Wetter kippt</h2><p>Regen, Nebel, Schnee oder Gewitter. Blitz und Donner kommen vom Spiel, die Gänsehaut vom Vorlesen.</p></article>
     <article class="akt kampf" data-von=".86" data-bis="1.1"><h2>Orks am Brunnen</h2><p>Das Spiel würfelt Initiative, Angriff und Parade. Eure eigenen Würfel zählen natürlich auch.</p>
       <div class="zauber" role="group" aria-label="Zauber ausprobieren"><button data-zauber="feuerball" aria-pressed="true">Feuerball</button><button data-zauber="blitz" aria-pressed="false">Blitz</button><button data-zauber="eis" aria-pressed="false">Eissplitter</button><button data-zauber="runen" aria-pressed="false">Runenkreis</button></div><p class="wink nur3d">Wähle einen Zauber und klicke auf den Platz.</p></article>
   </div>
 </section>
 
+<section class="helden abende">
+  <div class="text"><h2>Am Tisch mit zwei Bildschirmen</h2><p>Laptop einpacken, Monitor oder Fernseher anschließen, fertig. Der Weltenwürfel öffnet zwei Fenster: dein Regiepult auf dem Laptop und die Bühne auf dem großen Bild.</p></div>
+  <img src="bilder/abend.jpg" width="1600" height="1000" loading="lazy" alt="Ein Laptop mit dem Regiepult, dahinter ein großer Monitor mit der Szene für alle">
+  <div class="text"><h2>Oder jeder an seinem Laptop</h2><p>Öffne eine Runde und schick deinen Freunden den Link. Bis zu acht Leute treten im Browser bei, jeder wählt einen Helden, bewegt ihn und würfelt selbst. Mit einem Mikrofon könnt ihr direkt im Spiel miteinander reden. Ein Konto braucht niemand.</p></div>
+  <img src="bilder/online.jpg" width="1600" height="1000" loading="lazy" alt="Drei Laptops in einer Online-Runde: vorn das Regiepult, dahinter zwei Mitspieler mit eigenem Blick auf das Dorf">
+</section>
+
 <section class="zwei">
-  <div class="text"><h2>Du siehst alles. Der Tisch sieht, was du zeigst.</h2><p>Der Weltenwürfel öffnet zwei Fenster. Auf deinem liegen Geheimnisse, Proben und verborgene Gegner. Das andere kommt auf den Fernseher und zeigt nur, was die Gruppe schon entdeckt hat.</p></div>
-  <div class="vergleich"><img src="bilder/sicht-tisch.jpg" width="1600" height="883" loading="lazy" alt="Tischansicht: Unerforschtes liegt im Dunkeln"><img class="oben" src="bilder/sicht-regie.jpg" width="1600" height="883" loading="lazy" alt="Dieselbe Szene am Regiepult: Die verborgenen Gegner sind sichtbar"><b class="links">Dein Regiepult</b><b class="rechts">Der Tisch</b><i class="kante" aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Zwischen Regiepult und Tisch vergleichen"></div>
+  <div class="text"><h2>Du siehst alles. Die anderen sehen, was du zeigst.</h2><p>Auf deinem Pult liegen Geheimnisse, Proben und verborgene Gegner. Du weißt, dass am Feuer Orks sitzen und wo die Falltür im Turm ist. Für die Gruppe sind es nur Unbekannte am Feuer.</p></div>
+  <div class="vergleich"><img src="bilder/sicht-tisch.jpg" width="1490" height="883" loading="lazy" alt="Tischansicht: Am Feuer sitzen Unbekannte, der Turm verrät nichts"><img class="oben" src="bilder/sicht-regie.jpg" width="1490" height="883" loading="lazy" alt="Dieselbe Szene am Regiepult: Es sind Orks, und im Turm ist eine Falltür"><b class="links">Dein Regiepult</b><b class="rechts">Die Gruppe</b><i class="kante" aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Zwischen Regiepult und Gruppe vergleichen"></div>
 </section>
 
 <section class="welt">
   <div class="text"><h2>Würfle dir eine Welt</h2><p>Küsten, Gebirge, Länder, Leute und eine große Geschichte entstehen jedes Mal neu. Auch wer Regie führt, erfährt erst beim Spielen, was dahintersteckt. Probier es gleich hier aus.</p>
     <div class="wahl"><label for="form">Form der Welt</label><select id="form"><option value="">Überrasch mich</option><option value="kontinent">Ein Kontinent</option><option value="zwei">Zwei Kontinente</option><option value="inseln">Eine Inselwelt</option></select><button class="knopf" id="wuerfeln">Welt würfeln</button></div>
-    <p class="welt-wort" role="status">Das Bild zeigt die Rabenlande, eine Welt von vielen.</p></div>
-  <div class="weltfeld"><img src="bilder/welt.jpg" width="1600" height="900" loading="lazy" alt="Gewürfelte Inselwelt mit sieben Ländern"></div>
+    <p class="welt-wort" role="status">Das Bild zeigt die Lande am Ende der Schnur, eine Welt von vielen. Weltnummer 61040.</p></div>
+  <div class="weltfeld"><img src="bilder/welt.jpg" width="1600" height="1000" loading="lazy" alt="Gewürfelte Inselwelt mit Schnee, Steppe, Dschungel und Vulkanen"></div>
 </section>
 
 <section class="helden">
-  <div class="text"><h2>Niemand da? Spiel allein.</h2><p>Das Spiel erzählt die Szenen, stellt dich vor Entscheidungen und führt Gegner und Nebenfiguren. Du siehst nur, was deine Helden wissen. Das kurze Abenteuer „Das Licht im Wald“ erklärt dir unterwegs alle Regeln. Danach suchst du dir unter mehr als 220 fertigen Geschichten eine aus oder reist frei durch die Welt. Unterwegs sammelst du 21 Andenken.</p></div>
-  <img src="bilder/solo.jpg" width="1600" height="1000" loading="lazy" alt="Solo-Modus: links der Schauplatz im Wald, rechts Erzählung und Entscheidungen">
-  <div class="text"><h2>Passt in die Hosentasche</h2><p>Auf Handy und iPad spielst du sofort im Browser. Oben siehst du den Ort in 3D, unten liest du und entscheidest. Schieb den orangenen Griff, wie du es brauchst, oder sieh dich mit den Augen deiner Helden um. Legst du das Spiel auf den Home-Bildschirm, läuft es auch ohne Internet.</p></div>
-  <img src="bilder/handy.jpg" width="1600" height="1000" loading="lazy" alt="Drei Handys: ein Ort von oben, der Blick aus den Augen eines Helden und die Auswahl der Abenteuer">
-  <div class="text"><h2>Bau dir einen Helden</h2><p>Volk, Beruf, Talente, Zauber, Schwächen und ein Hut, wenn es sein muss. Das Spiel rechnet mit und stellt die Figur gleich ins Dorf. Wer mitspielt, baut zu Hause und schickt dir die Datei.</p></div>
-  <img src="bilder/schmiede.jpg" width="1600" height="900" loading="lazy" alt="Heldenschmiede: links die Figur in 3D, rechts ihre Talente">
+  <div class="text"><h2>Niemand da? Spiel allein.</h2><p>Das Spiel erzählt die Szenen, stellt dich vor Entscheidungen und führt Gegner und Nebenfiguren. Du siehst nur, was deine Helden wissen. Das kurze Abenteuer „Das Licht im Wald“ erklärt dir unterwegs alle Regeln. Danach suchst du dir unter mehr als 230 fertigen Geschichten eine aus oder reist frei durch die Welt. Unterwegs sammelst du 21 Andenken.</p></div>
+  <img src="bilder/solo.jpg" width="1600" height="1000" loading="lazy" alt="Allein spielen: links der Marktplatz von Rabenfurt, rechts Erzählung und Entscheidungen">
+  <div class="text"><h2>Sieh dich mit eigenen Augen um</h2><p>Ein Klick, und du stehst als Held mitten auf dem Markt. Du gehst durch die Gassen, schaust zu den Dächern hinauf und sprichst an, wen du triffst. Das geht allein und in der Online-Runde.</p></div>
+  <img src="bilder/umsehen.jpg" width="1600" height="1000" loading="lazy" alt="Blick eines Helden über den Marktplatz, mit Leuten, Ständen und dem Stadttor">
+  <div class="text"><h2>Echte Gestalten, echtes Getier</h2><p>Menschen, Zwerge und Drachen haben Gesichter, Rüstungen und Schuppen, die im Fackelschein glänzen. Fünfzehn Tierarten laufen, fliegen und krabbeln durch die Welt, vom Huhn bis zum Bären.</p></div>
+  <img src="bilder/drache.jpg" width="1600" height="900" loading="lazy" alt="Ein roter Drache steht in einer Höhle vor den Helden, hinter ihm leuchten Kristalle">
   <div class="text"><h2>Geh ruhig hinein</h2><p>Gasthäuser, Wohnhäuser, Schmieden, Scheunen, Tempel und Burgen haben ein Innenleben. Ein Klick auf die Tür, und die Gruppe steht in der Stube. Welche Zimmer der Tisch sieht, entscheidest du.</p></div>
-  <img src="bilder/gasthaus.jpg" width="1600" height="900" loading="lazy" alt="Ein Gasthaus von innen, mit Schankraum, Küche und Gästezimmern">
+  <img src="bilder/gasthaus.jpg" width="1600" height="900" loading="lazy" alt="Ein Gasthaus von innen, mit Kamin, Schankraum und Treppe">
+  <div class="text"><h2>Und tiefer hinunter</h2><p>An gewürfelten Orten führen Stollen, Dolinen und verborgene Falltüren unter die Erde. Unten warten Erzkammern, alte Gänge und manchmal jemand, der seit drei Jahren Überstunden macht.</p></div>
+  <img src="bilder/stollen.jpg" width="1600" height="900" loading="lazy" alt="Der Eingang eines Stollens bei Nacht, mit Laterne, Schienen und einer beladenen Lore">
+  <div class="text"><h2>Bau dir einen Helden</h2><p>Volk, Beruf, Talente, Zauber, Schwächen und ein Hut, wenn es sein muss. Das Spiel rechnet mit und stellt die Figur gleich ins Dorf. Wer mitspielt, baut zu Hause und schickt dir die Datei.</p></div>
+  <img src="bilder/schmiede.jpg" width="1600" height="900" loading="lazy" alt="Heldenschmiede: links eine Zwergin mit Kriegshammer in 3D, rechts Volk und Erfahrung">
+  <div class="text"><h2>Behalte deine Orte</h2><p>Im Weltenbauer würfelst du Dörfer, Häfen, Burgen und Höhlen und änderst, was dir nicht passt. Was dir gefällt, legst du unter „Meine Orte“ ab. Mit einem kurzen Ortscode besuchen auch deine Freunde den gewürfelten Ort. Was du von Hand verändert hast, gibst du als Datei mit.</p></div>
+  <img src="bilder/orte.jpg" width="1600" height="1000" loading="lazy" alt="Die Sammlung „Meine Orte“ mit sechs gewürfelten Orten, darunter eine verschneite Burg und ein Hafen">
+  <div class="text"><h2>Der Abend schreibt sich selbst auf</h2><p>Das Spiel führt eine Chronik mit Orten, großen Würfen, Patzern und Bildern des Abends. Du kannst darin blättern, Sätze ändern und jede Seite als Bild sichern. Spielt ihr später weiter, erzählt ein kurzer Rückblick, was bisher geschah.</p></div>
+  <img src="bilder/chronik.jpg" width="1600" height="1000" loading="lazy" alt="Eine Doppelseite der Chronik mit Bildern und Einträgen eines Spieleabends">
 </section>
 
 <section class="beispiele">
-  <div class="text"><h2>Was in den Glockenlanden so geredet wird</h2><p>Die mitgelieferte Welt hat zwölf Länder, 159 Orte und 239 fertige Abenteuer. Hier sind sechs Gerüchte aus den Wirtshäusern. Mehr verraten wir nicht, vielleicht spielst du ja mit.</p></div>
+  <div class="text"><h2>Was in den Glockenlanden so geredet wird</h2><p>Die mitgelieferte Welt hat zwölf Länder, 159 Orte und 245 Abenteuer. Hier sind sechs Gerüchte aus den Wirtshäusern. Mehr verraten wir nicht, vielleicht spielst du ja mit.</p></div>
   <ul class="reihe" tabindex="0" aria-label="Beispiele für Abenteuer">
-    <li class="weit"><img src="bilder/ort-1.jpg" loading="lazy" width="1600" height="900" alt="Fest auf dem Dorfplatz"><blockquote>In Rabenfurt stiehlt jemand Dinge und legt dafür Quittungen hin. Der Rat ist außer sich, denn die Quittungen stimmen.</blockquote><h3>Der ehrliche Dieb von Rabenfurt</h3></li>
-    <li><img src="bilder/ort-2.jpg" loading="lazy" width="1600" height="900" alt="Dunkles Gewölbe im Fackelschein"><blockquote>In Eisenruh gibt es eine Tür, die von unten verriegelt ist. Seit drei Nächten klopft es höflich.</blockquote><h3>Es klopft von unten</h3></li>
-    <li class="weit"><img src="bilder/ort-3.jpg" loading="lazy" width="1600" height="900" alt="Wilde Landschaft"><blockquote>Auf Sankt Walburg haben die Schafe den Bürgermeister abgewählt. Es war eine saubere Wahl.</blockquote><h3>Der Rat der Schafe</h3></li>
-    <li><img src="bilder/ort-4.jpg" loading="lazy" width="1600" height="900" alt="Tropfsteinhöhle"><blockquote>In den Kupferhalden fahren die Loren von selbst. Lore Sieben kommt seit gestern mit Briefen zurück.</blockquote><h3>Lore Sieben fährt allein</h3></li>
-    <li class="weit"><img src="bilder/ort-5.jpg" loading="lazy" width="1600" height="900" alt="Burg im Unwetter"><blockquote>Der Finsterfürst Norbert sucht Helden, die ihn besiegen. Er bietet Verpflegung und ein Gästezimmer.</blockquote><h3>Der Finsterfürst gibt sich Mühe</h3></li>
-    <li><img src="bilder/ort-6.jpg" loading="lazy" width="1600" height="900" alt="Regiepult mit Weltkarte"><blockquote>Ein Fischer aus Rumfass ist angeklagt, das Meer beleidigt zu haben. Darauf steht der Untergang des ganzen Dorfes.</blockquote><h3>Der eine Paragraf</h3></li>
+    <li class="weit"><img src="bilder/ort-1.jpg" loading="lazy" width="1600" height="900" alt="Markt am Fluss in Rabenfurt"><blockquote>In Rabenfurt stiehlt jemand Dinge und legt dafür Quittungen hin. Der Rat ist außer sich, denn die Quittungen stimmen.</blockquote><h3>Der ehrliche Dieb von Rabenfurt</h3></li>
+    <li><img src="bilder/ort-2.jpg" loading="lazy" width="1000" height="1000" alt="Zwergenwache im verschneiten Eisenruh"><blockquote>In Eisenruh gibt es eine Tür, die von unten verriegelt ist. Seit drei Nächten klopft es höflich.</blockquote><h3>Es klopft von unten</h3></li>
+    <li class="weit"><img src="bilder/ort-3.jpg" loading="lazy" width="1600" height="900" alt="Schafe auf dem Dorfplatz von Sankt Walburg"><blockquote>Auf Sankt Walburg haben die Schafe den Bürgermeister abgewählt. Es war eine saubere Wahl.</blockquote><h3>Der Rat der Schafe</h3></li>
+    <li><img src="bilder/ort-4.jpg" loading="lazy" width="1000" height="1000" alt="Zwei Riesenspinnen vor leuchtenden Kristallen"><blockquote>In den Kupferhalden fahren die Loren von selbst. Lore Sieben kommt seit gestern mit Briefen zurück.</blockquote><h3>Lore Sieben fährt allein</h3></li>
+    <li class="weit"><img src="bilder/ort-5.jpg" loading="lazy" width="1600" height="900" alt="Die Burg des Finsterfürsten in verbranntem Land"><blockquote>Der Finsterfürst Norbert sucht Helden, die ihn besiegen. Er bietet Verpflegung und ein Gästezimmer.</blockquote><h3>Der Finsterfürst gibt sich Mühe</h3></li>
+    <li><img src="bilder/ort-6.jpg" loading="lazy" width="1000" height="1000" alt="Versammlung am Strand in der Abenddämmerung"><blockquote>Ein Fischer aus Rumfass ist angeklagt, das Meer beleidigt zu haben. Darauf steht der Untergang des ganzen Dorfes.</blockquote><h3>Der eine Paragraf</h3></li>
   </ul>
 </section>
 
-<section class="drin"><div class="text"><h2>Alles in einer Datei</h2></div>
+<section class="drin"><div class="text"><h2>Was sonst noch drinsteckt</h2></div>
   <dl>
-    <div><dt>Karten und Schauplätze</dt><dd>Dörfer, Häfen, Burgen, Wälder, Verliese und Höhlen in 3D. Mit dem Weltenbauer baust du eigene.</dd></div>
+    <div><dt>Karten und Schauplätze</dt><dd>Dörfer, Häfen, Burgen, Wälder, Schiffe, Verliese und Höhlen in 3D. Mit dem Weltenbauer baust du eigene.</dd></div>
     <div><dt>Abenteuer</dt><dd>Fertige, gewürfelte und selbst geschriebene. Mit Vorlesetexten, Geheimnissen, Proben und Karten.</dd></div>
     <div><dt>Würfel und Kampf</dt><dd>Proben, Initiative, Manöver, Wunden und Rettung in letzter Sekunde. Jeden Wurf im Kampf und bei Talentproben kannst du durch echte Würfel ersetzen.</dd></div>
     <div><dt>Helden und Zauber</dt><dd>21 Berufe, dazu Zauber und Wunder mit Kosten, Widerstand und Wirkung. Heldenbögen lassen sich ausdrucken.</dd></div>
-    <div><dt>Musik und Geräusche</dt><dd>Sie passen sich Ort, Wetter und Stimmung an und entstehen direkt im Browser.</dd></div>
-    <div><dt>Deine Daten</dt><dd>Spielstände bleiben auf deinem Rechner. Es gibt kein Konto und keine Werbung.</dd></div>
+    <div><dt>Musik und Geräusche</dt><dd>Eingespielte Musik für 21 Stimmungen, dazu echte Aufnahmen vom Specht bis zum Donner. Alles passt sich Ort, Wetter und Stimmung an.</dd></div>
+    <div><dt>Deine Daten</dt><dd>Spielstände bleiben auf deinem Rechner. Es gibt kein Konto und keine Werbung. Online verbinden sich eure Rechner direkt miteinander.</dd></div>
   </dl></section>
 
-<section class="laden" id="laden">
-  <div class="text"><h2>In einer Minute am Tisch</h2><p>Du brauchst einen Computer mit einem aktuellen Chrome und am besten einen zweiten Bildschirm. Fürs Alleinspielen reicht einer. Auf Handy und Tablet spielst du ohne Herunterladen allein. <a href="Spieltisch.html">Hier geht es los.</a></p></div>
-  <div class="text app"><h3>Als App aufs Handy oder iPad</h3><p>Öffne das Spiel und lege es auf den Home-Bildschirm. Danach startet es ohne Browserleiste und auch ohne Internet.</p><p><strong>iPhone und iPad:</strong> In Safari auf „Teilen“ tippen, dann „Zum Home-Bildschirm“. <strong>Android:</strong> In Chrome im Menü „App installieren“ wählen.</p><p>Fang am besten gleich in der App an. Spielstände aus dem Browser ziehen auf dem iPhone nicht mit um.</p><p><a class="knopf dunkel" href="Spieltisch.html">Spiel öffnen</a></p></div>
+<section class="laden" id="los">
+  <div class="text"><h2>In einer Minute am Tisch</h2><p>Du brauchst einen Laptop oder Computer mit Internet und einem aktuellen Chrome. Für den Spieleabend am Tisch nimmst du einen zweiten Bildschirm dazu.</p></div>
   <ol>
-    <li><h3>Herunterladen</h3><p>Eine einzige Datei, etwa 10,3 MB groß.</p><p><a class="knopf dunkel" href="Spieltisch.html" download="Weltenwürfel.html">Weltenwürfel herunterladen</a></p></li>
-    <li><h3>Doppelklicken</h3><p>Die Datei öffnet sich im Browser. Falls ein anderes Programm startet, klicke sie mit rechts an und wähle „Öffnen mit“ und dann Chrome. Internet brauchst du ab jetzt keines mehr.</p></li>
-    <li><h3>Losspielen</h3><p>Allein wählst du „Allein spielen“ und legst los. Mit Spielleitung wählst du ein Abenteuer, klickst auf „Tischfenster öffnen“ und ziehst das neue Fenster auf den Fernseher. Dann öffnest du den Vorhang.</p></li>
+    <li><h3>Öffnen</h3><p>Das Spiel läuft direkt im Browser. Nichts installieren, nirgends anmelden.</p><p><a class="knopf dunkel" href="Spieltisch.html">Weltenwürfel öffnen</a></p></li>
+    <li><h3>Aussuchen</h3><p>Allein, mit Spielleitung oder bei Freunden: Das Startbild zeigt dir alle Wege. Zum Kennenlernen nimmst du „Das Licht im Wald“, das dauert etwa 20 Minuten.</p></li>
+    <li><h3>Losspielen</h3><p>Am Tisch klickst du auf „Tischfenster öffnen“ und ziehst das neue Fenster auf den großen Bildschirm. Für Freunde in der Ferne klickst du auf „Online spielen“ und schickst den Link. Dann öffnest du den Vorhang.</p></li>
   </ol>
-  <p class="nur-online">Nur mal hineinschauen? <a href="Spieltisch.html">Starte das Spiel direkt hier im Browser.</a></p>
-  <p class="warnung"><strong>Spielst du bei jemandem mit?</strong> Dann stöbere lieber nicht in den Glockenlanden. In der Datei stehen alle Geheimnisse.</p>
+  <p class="warnung"><strong>Spielst du bei jemandem mit?</strong> Dann stöbere lieber nicht in den Glockenlanden. Dort stehen alle Geheimnisse.</p>
 </section>
 </main>
-<footer><p>Der Weltenwürfel ist ein privates, kostenloses Fanprojekt für Runden, die mit den Regeln von „Das Schwarze Auge“ spielen. Er ist nicht offiziell und steht in keiner Verbindung zu den Rechteinhabern. Alle Regelerklärungen sind in eigenen Worten geschrieben. Welten, Texte und Karten sind frei erfunden.</p><p>Verwendet three.js und PeerJS (<a href="LIZENZEN.txt">Lizenztexte</a>) und die Schriften Alegreya Sans und Grenze Gotisch (OFL). Musik: „Into the Wilds“, „Song of the Forge“, „World of Magic“ und „Legionnaire“ von <a href="https://www.scottbuckley.com.au">Scott Buckley</a>, CC BY 4.0, in der Lautstärke angeglichen und in Abschnitte geteilt. <a href="klaenge/QUELLEN.txt">Herkunft aller Geräusche</a>.</p></footer>
+<footer><p>Der Weltenwürfel ist ein privates, kostenloses Fanprojekt für Runden, die mit den Regeln von „Das Schwarze Auge“ spielen. Er ist nicht offiziell und steht in keiner Verbindung zu den Rechteinhabern. Alle Regelerklärungen sind in eigenen Worten geschrieben. Welten, Texte und Karten sind frei erfunden.</p><p>Verwendet three.js und PeerJS (<a href="LIZENZEN.txt">Lizenztexte</a>) und die Schriften Alegreya Sans und Grenze Gotisch (OFL). Musik von <a href="https://www.scottbuckley.com.au">Scott Buckley</a>, CC BY 4.0, in der Lautstärke angeglichen und in Abschnitte geteilt. <a href="klaenge/QUELLEN.txt">Alle Musiktitel und die Herkunft der Geräusche</a>. Tiere von mehreren Künstlern, CC BY 4.0, und Zeichen von game-icons.net, CC BY 3.0, beide verändert. <a href="LIZENZEN.txt">Alle Namen</a>.</p></footer>
 </body></html>
