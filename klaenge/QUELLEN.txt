@@ -78,6 +78,7 @@ knarren: 50-rpg-sound-effects | Kenney | CC0 | https://opengameart.org/content/5
 korn: 040201LowerGeyserBasinWindInTreesBinaural01011 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 kraehe: CommonRavenGRTE | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 kraehe: RavenBlackSandBasin | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
+l-bach: 363120 fractalstudios water-trickle.wav | FractalStudios | CC0 | https://commons.wikimedia.org/wiki/File:363120_fractalstudios_water-trickle.wav
 l-blaetter: 040201LowerGeyserBasinWindInTreesBinaural01011 | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 l-dorf: crowd-shoutingspeaking-ambience | StarNinjas | CC0 | https://opengameart.org/content/crowd-shoutingspeaking-ambience
 l-feuer: fireplace-sound-loop | PagDev | CC0 | https://opengameart.org/content/fireplace-sound-loop
@@ -95,6 +96,7 @@ l-moewen: Gulls above the street at dawn.ogg | earthcalling | Public domain | ht
 l-nacht: austral | yorgen (AustralWaves) | CC0 | https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings
 l-regen: austral | yorgen (AustralWaves) | CC0 | https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings
 l-schenke: crowd-shoutingspeaking-ambience | StarNinjas | CC0 | https://opengameart.org/content/crowd-shoutingspeaking-ambience
+l-ufer: Water on Rocks.ogg | Dsw4 | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Water_on_Rocks.ogg
 l-urwald: austral | yorgen (AustralWaves) | CC0 | https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings
 l-voegel: YELLDawnChorus | National Park Service | gemeinfrei (Werk der US-Regierung) | https://www.nps.gov/subjects/sound/gallery.htm
 l-werkstatt: 50-rpg-sound-effects | Kenney | CC0 | https://opengameart.org/content/50-rpg-sound-effects
