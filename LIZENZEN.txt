@@ -154,4 +154,5 @@ THE SOFTWARE.
 
 Menschenfiguren (Kleidung, Körper, Haare, Bewegungen): Quaternius, https://quaternius.com, CC0 1.0
 Oberflächen, Laub und einige Modelle: Poly Haven, https://polyhaven.com, CC0 1.0. Urheber je Datei stehen im Spiel unter „Mitwirkende und Quellen“.
+Tiere: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ , für das Spiel vereinfacht, umgefärbt und neu bewegt. Pferd und Huhn: Amelia Mika und Nicole Harris. Bär: Nyilonelycompany. Spinne: Shadocks. Drache: Regina Cachoa. Hase: FourthGreen. Kröte: Timsblends. Wolf, Krokodil und Katze (Fell neu gestaltet): Animal Animator, https://animalanimator.com, https://animalanimator.com/the-ultimate-sphinx-cat-reference-for-animal-animators/ . Hirschkuh und Esel: WildMesh 3D. Schaf: MightyGangsta13, bewegt von kenchoo. Ziege: GerardoA400. Rabe: itzKiiro, mit KI erstellt. Alle von sketchfab.com, Links im Spiel unter „Mitwirkende und Quellen“.
 Milchstraße und Mond: NASA/Goddard Space Flight Center Scientific Visualization Studio, Ernie Wright. Daten: ESA/Gaia, LRO, Arizona State University

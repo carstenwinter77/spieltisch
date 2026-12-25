@@ -4,7 +4,7 @@ self.addEventListener('install', e => e.waitUntil(caches.open(FACH).then(c => c.
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('spieltisch-') && k !== FACH && k !== KLANG).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
-  if (e.request.method === 'GET' && u.origin === location.origin && /\/(klaenge|oberflaechen)\//.test(u.pathname)) { // Aufnahmen und scharfe Oberflächen: einmal geladen, bleiben sie auch ohne Netz da; der Stand steht hinter dem Fragezeichen
+  if (e.request.method === 'GET' && u.origin === location.origin && /\/(klaenge|oberflaechen|tiere)\//.test(u.pathname)) { // Aufnahmen und scharfe Oberflächen: einmal geladen, bleiben sie auch ohne Netz da; der Stand steht hinter dem Fragezeichen
     e.respondWith((async () => { const c = await caches.open(KLANG), da = await c.match(e.request); if (da) return da; const r = await fetch(e.request); if (r.ok) { await c.delete(e.request, { ignoreSearch: true }); await c.put(e.request, r.clone()); } return r; })()); return;
   }
   if (e.request.method !== 'GET' || u.origin !== location.origin || !DABEI.some(d => u.pathname.endsWith('/' + d))) return;
