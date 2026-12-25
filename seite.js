@@ -12156,7 +12156,11 @@ void main(){vec2 p=w.xz;vec4 H=texture2D(uH,ku(p));float o=offen(p),d=-H.y;vec3 
  c=dunst(c,w);gl_FragColor=vec4(ton(c),1.);}`,X0=`attribute vec4 farbe;varying vec4 vF;varying vec3 w;varying vec3 vN;varying float vO;uniform vec4 uPlatz;uniform float uStets;
 void main(){vF=farbe;
 #ifdef USE_INSTANCING
- vec2 m=instanceMatrix[3].xz;vec3 q=mat3(instanceMatrix)*position;vN=normalize(mat3(instanceMatrix)*normal);vF.rgb*=instanceColor;
+ vec2 m=instanceMatrix[3].xz;vec3 q=mat3(instanceMatrix)*position;vN=normalize(mat3(instanceMatrix)*normal);
+#ifdef USE_INSTANCING_COLOR
+vF.rgb*=instanceColor;
+#endif
+
 #else
  vec2 m=uPlatz.xy;float cs=cos(uPlatz.w),sn=sin(uPlatz.w);mat3 D=mat3(cs,0.,-sn,0.,1.,0.,sn,0.,cs);vec3 q=D*position*uPlatz.z;vN=D*normal;
 #endif
