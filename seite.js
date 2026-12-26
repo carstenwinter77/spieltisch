@@ -5001,7 +5001,7 @@ Der Marktplatz ist voll. Auf dem Podest steht der siebte Stuhl, und zum ersten M
 
 ### achter-stein | Der achte Gast | fuhrmannsruh | 2
 ~ In Fuhrmannsruh taucht jede Nacht ein Gast mehr am Tisch auf, als gekommen sind. Morgens fehlt dafür ein anderer.
-= Einer zu viel | fuhrmannsruh | nacht regen | wirtin:Meline,buerger:Fuhrmann Gernot,buerger:Lene,streuner:Fiedler Hanno,haendler:Tobor
+= Einer zu viel | gasthaus:Gasthaus in Fuhrmannsruh | nacht regen | wirtin:Meline,buerger:Fuhrmann Gernot,buerger:Lene,streuner:Fiedler Hanno,haendler:Tobor
 Das Feuer brennt, der Regen trommelt, und Meline verteilt Schüsseln. Sieben Gäste, sieben Schüsseln. Dann hält sie inne und zählt noch einmal. Acht. Alle am Tisch sehen einander an, und jeder schwört, den Rest seit gestern zu kennen.
 ! Der achte Gast ist ein Vergessener: ein Wesen, das sich in Erinnerungen setzt. Es ist Hanno. Niemand kann sagen, wann der Fiedler ins Dorf kam.
 ! In den letzten drei Nächten verschwanden drei Fuhrleute. Niemand erinnert sich, dass es sie gab. Nur ihre Karren stehen noch im Hof.
@@ -9709,12 +9709,12 @@ Auf einem Schild steht: „ZU HEISS“. Darunter sitzt ein Dämon und hält die 
 ! Der Arbeitgeber ist Fürst Kohlrab, ein sehr alter Dämon, der selbst seit zwölftausend Jahren nicht gesessen hat.
 ? Die Forderungen aufschreiben | Rechtskunde | 0 | Eine Pause. Ein Glas Wasser. | Ein freier Tag, an dem niemand gequält wird. | Ganz hinten hebt einer die Hand und fragt nach einem Hobby.
 ? Heizerin Funka befragen | Menschenkenntnis | 0 | Das Feuer wird kleiner. | Seit die Dämonen offen reden, fehlt ihm der Brennstoff. | Sie ist nicht traurig darüber.
-= Beim Fürsten | bibliothek:Das Kontor des Fürsten | nacht | daemon:Fürst Kohlrab=freund,!daemon:Aufseher*2,!kultist:Schreiber*3
+= Beim Fürsten | bibliothek:Das Kontor des Fürsten | nacht | daemon:Fürst Kohlrab=freund,!daemon:Aufseher*2,!kultist:Schreiber*2
 Ein Saal voller Akten, die glühen. Hinter einem Schreibtisch, der einmal ein Berg war, steht ein riesiger Dämon und unterschreibt, ohne hinzusehen. „Pause?“, fragt er. Er spricht das Wort aus wie eine fremde Speise. „Was macht man da?“
 ? Dem Fürsten eine Pause erklären | Bekehren & Überzeugen | 0 | Er schreibt es auf. | Er setzt sich probeweise. | Er sitzt. Eine einzelne Akte geht aus. Er sieht ihr nach und lächelt.
 > Die Aufseher sind gegen Pausen | 3
 > Verhandeln am Feuer | 4
-= Überstunden | bibliothek:Das Kontor des Fürsten | nacht kampf | daemon:Aufseher*2,kultist:Schreiber*3
+= Überstunden | bibliothek:Das Kontor des Fürsten | nacht kampf | daemon:Aufseher*2,kultist:Schreiber*2
 „Wer sich setzt, wird abgemahnt!“, brüllen sie und heben ihre glühenden Stempel.
 ! Die Schreiber legen die Waffen nieder, sobald man ihnen Feierabend wünscht. Die Aufseher muss man wirklich schlagen.
 = Der erste Feierabend | hier | daemmer klar | daemon:Fürst Kohlrab=freund,daemon:Sprecher Zündel=freund,daemon:Streikender Dämon*3=freund,zwerg:Heizerin Funka
